@@ -1,7 +1,7 @@
 {
   "version": "1.5.4",
-  "collection_time": "2026-11-27T20:58:53.248999+05:30",
-  "latest_expected_date": "2026-11-27",
+  "collection_time": "2026-11-30T21:09:21.196824+05:30",
+  "latest_expected_date": "2026-11-30",
   "overall_status": "COMPLETE",
   "required_sources": [
     "participant_oi"
@@ -27,6 +27,19 @@
     {
       "source": "participant_oi",
       "status": "SAVED",
+      "records": 4,
+      "actual_date": "2026-11-30",
+      "sha256": "7941f75624f3832302c289b6be3c6a4bb5c51662b9837fd10a567f696efd8946",
+      "error": "",
+      "validation_status": [
+        "VERIFIED_WITH_WARNING"
+      ],
+      "eligible_for_analysis": true,
+      "validation_warnings": "[{\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Call Long\", \"calculated\": 5249459, \"official\": 5249460, \"difference\": -1}, {\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Put Long\", \"calculated\": 6169201, \"official\": 6169202, \"difference\": -1}, {\"type\": \"MARKET_BALANCE\", \"segment\": \"Index Call\", \"official_long\": 5249460, \"official_short\": 5249460, \"difference\": 0, \"participant_difference\": -1}, {\"type\": \"MARKET_BALANCE\", \"segment\": \"Index Put\", \"official_long\": 6169202, \"official_short\": 6169202, \"difference\": 0, \"participant_difference\": -1}]"
+    },
+    {
+      "source": "participant_oi",
+      "status": "UNCHANGED",
       "records": 4,
       "actual_date": "2026-11-27",
       "sha256": "890d831c9b56f74007f385353308517ea1bfd8a768971508eefabaf6a3977409",
@@ -64,24 +77,11 @@
       "validation_warnings": "[{\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Call Long\", \"calculated\": 3764976, \"official\": 3764977, \"difference\": -1}, {\"type\": \"MARKET_BALANCE\", \"segment\": \"Index Call\", \"official_long\": 3764977, \"official_short\": 3764977, \"difference\": 0, \"participant_difference\": -1}]"
     },
     {
-      "source": "participant_oi",
-      "status": "UNCHANGED",
-      "records": 4,
-      "actual_date": "2026-11-23",
-      "sha256": "43837bc245f212161198b14c8400172ab92458404d9af6a5c71cb8adc3deb238",
-      "error": "",
-      "validation_status": [
-        "VERIFIED"
-      ],
-      "eligible_for_analysis": true,
-      "validation_warnings": "[]"
-    },
-    {
       "source": "fii_dii_unverified",
       "status": "SAVED",
       "records": 2,
-      "actual_date": "2026-11-27",
-      "sha256": "a203f6b159797fae58013ca23b819c5f34771f6ef8438e879afe6decf386fe5d",
+      "actual_date": "2026-11-30",
+      "sha256": "51b9b09b71cd8806d501882f608aae1338513d2ec5f337274949b014845691a0",
       "error": "",
       "validation_status": [
         "SCOPE_UNVERIFIED"
