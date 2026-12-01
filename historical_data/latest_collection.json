@@ -1,11 +1,11 @@
 {
   "version": "1.3",
-  "started": "2026-12-01T21:56:12.695998+05:30",
-  "finished": "2026-12-01T21:56:15.012843+05:30",
-  "collection_date": "2026-12-01",
-  "saved": 2,
-  "unchanged": 3,
-  "failed_attempts": 0,
+  "started": "2026-12-02T00:45:52.304192+05:30",
+  "finished": "2026-12-02T00:45:54.355529+05:30",
+  "collection_date": "2026-12-02",
+  "saved": 1,
+  "unchanged": 4,
+  "failed_attempts": 1,
   "successful_sources": [
     "block",
     "bulk",
@@ -16,33 +16,41 @@
   "results": [
     {
       "source": "universe",
-      "status": "UNCHANGED",
+      "status": "SAVED",
       "records": 218,
-      "actual_date": "2026-12-01",
+      "actual_date": "2026-12-02",
       "sha256": "91b466e0fae971ab7f286f0175c0ccfcb3cbc0b8506088d8b3af2642402704b7",
       "error": ""
     },
     {
       "source": "bulk",
-      "status": "SAVED",
+      "status": "UNCHANGED",
       "records": 151,
       "fo_matched_current_universe": 0,
-      "requested_date": "2026-12-01",
+      "requested_date": "2026-12-02",
       "actual_date": "2026-12-01",
-      "date_match": true,
+      "date_match": false,
       "sha256": "5d038387a3b96d3f3510dcf6213847c4f56fe5bb64b23b7ced04adc177fbdb7f",
       "error": ""
     },
     {
       "source": "block",
-      "status": "SAVED",
+      "status": "UNCHANGED",
       "records": 12,
       "fo_matched_current_universe": 0,
-      "requested_date": "2026-12-01",
+      "requested_date": "2026-12-02",
       "actual_date": "2026-12-01",
-      "date_match": true,
+      "date_match": false,
       "sha256": "2a533a15721d260c2a03a299fd2588342803b377679ebd53ea01e4a82ee55c10",
       "error": ""
+    },
+    {
+      "source": "short",
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-02",
+      "actual_date": null,
+      "error": "HTTP 404"
     },
     {
       "source": "short",
