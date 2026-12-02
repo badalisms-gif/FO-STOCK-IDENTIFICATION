@@ -1,0 +1,56 @@
+{
+  "version": "1.5.4",
+  "source": "https://www.nseindia.com/api/fiidiiTradeReact",
+  "date": "2026-12-02",
+  "status": "SCOPE_UNVERIFIED",
+  "eligible_for_analysis": false,
+  "matching_hosts": 2,
+  "raw_payload": [
+    {
+      "buyValue": "17077.29",
+      "category": "DII",
+      "date": "02-Dec-2026",
+      "netValue": "2268.03",
+      "sellValue": "14809.26"
+    },
+    {
+      "buyValue": "18495.01",
+      "category": "FII/FPI",
+      "date": "02-Dec-2026",
+      "netValue": "1288.4",
+      "sellValue": "17206.61"
+    }
+  ],
+  "records": [
+    {
+      "Report Date": "2026-12-02",
+      "Category": "DII",
+      "Buy Cr": 17077.29,
+      "Sell Cr": 14809.26,
+      "Net Cr": 2268.03,
+      "Market Scope": "UNVERIFIED_EXCHANGE_SCOPE",
+      "Numeric Validation": true,
+      "Date Validation": true,
+      "Scope Verified": false,
+      "Validation Status": "SCOPE_UNVERIFIED",
+      "Eligible For Analysis": false,
+      "Source URL": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "Matching API Hosts": 2
+    },
+    {
+      "Report Date": "2026-12-02",
+      "Category": "FII/FPI",
+      "Buy Cr": 18495.01,
+      "Sell Cr": 17206.61,
+      "Net Cr": 1288.4,
+      "Market Scope": "UNVERIFIED_EXCHANGE_SCOPE",
+      "Numeric Validation": true,
+      "Date Validation": true,
+      "Scope Verified": false,
+      "Validation Status": "SCOPE_UNVERIFIED",
+      "Eligible For Analysis": false,
+      "Source URL": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "Matching API Hosts": 2
+    }
+  ]
+}
