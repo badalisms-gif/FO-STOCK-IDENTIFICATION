@@ -5,7 +5,7 @@ Report Date,Symbol,Timestamp,Previous Close,Pre Open Price,Gap %,Buy Quantity,Se
 2026-12-02,ACUTAAS,2026-12-02T09:09:55+05:30,4115.0,4090.0,-0.6075334143377908,4311,16370,544,True,https://www.nseindia.in/api/market-data-pre-open
 2026-12-02,ADANIENSOL,2026-12-02T09:09:53+05:30,1340.5,1347.0,0.48489369638193835,11335,18883,6509,True,https://www.nseindia.in/api/market-data-pre-open
 2026-12-02,ADANIENT,2026-12-02T09:09:54+05:30,2618.0,2624.0,0.22918258212376585,15570,44487,2446,True,https://www.nseindia.in/api/market-data-pre-open
-2026-12-02,ADANIGREEN,2026-12-02T09:09:38+05:30,1215.0,1215.0,0.0,68703,110128,18438,True,https://www.nseindia.in/api/market-data-pre-open
+2026-12-02,ADANIGREEN,2026-12-02T09:09:44+05:30,1215.0,1221.0,0.49382716049382047,50695,91217,18956,True,https://www.nseindia.in/api/market-data-pre-open
 2026-12-02,ADANIPORTS,2026-12-02T09:09:53+05:30,1867.6,1869.0,0.07496251874063997,12227,32499,4653,True,https://www.nseindia.in/api/market-data-pre-open
 2026-12-02,ADANIPOWER,2026-12-02T09:09:52+05:30,200.55,200.5,-0.024931438544006923,291553,938580,41830,True,https://www.nseindia.in/api/market-data-pre-open
 2026-12-02,ALKEM,2026-12-02T09:09:53+05:30,5180.0,5160.0,-0.38610038610038533,1970,3194,435,True,https://www.nseindia.in/api/market-data-pre-open
@@ -15,7 +15,7 @@ Report Date,Symbol,Timestamp,Previous Close,Pre Open Price,Gap %,Buy Quantity,Se
 2026-12-02,ANGELONE,2026-12-02T09:09:44+05:30,385.05,382.0,-0.7921049214387743,46988,179301,19511,True,https://www.nseindia.in/api/market-data-pre-open
 2026-12-02,APARINDS,2026-12-02T09:09:43+05:30,14570.0,14601.0,0.21276595744681437,3806,3977,630,True,https://www.nseindia.in/api/market-data-pre-open
 2026-12-02,APLAPOLLO,2026-12-02T09:09:44+05:30,1587.4,1675.0,5.518457855612935,1221827,1949272,994276,True,https://www.nseindia.in/api/market-data-pre-open
-2026-12-02,APOLLOHOSP,2026-12-02T09:09:38+05:30,9110.0,9110.0,0.0,6917,10119,4962,True,https://www.nseindia.in/api/market-data-pre-open
+2026-12-02,APOLLOHOSP,2026-12-02T09:09:43+05:30,9110.0,9180.0,0.7683863885839637,2051,5013,4718,True,https://www.nseindia.in/api/market-data-pre-open
 2026-12-02,ASHOKLEY,2026-12-02T09:09:44+05:30,148.1,148.5,0.27008777852801646,584788,821280,114095,True,https://www.nseindia.in/api/market-data-pre-open
 2026-12-02,ASIANPAINT,2026-12-02T09:09:44+05:30,2586.4,2548.2,-1.476956387256434,5579,21136,3737,True,https://www.nseindia.in/api/market-data-pre-open
 2026-12-02,ASTRAL,2026-12-02T09:09:55+05:30,1257.7,1262.0,0.3418939333704296,6276,16055,597,True,https://www.nseindia.in/api/market-data-pre-open
@@ -46,7 +46,7 @@ Report Date,Symbol,Timestamp,Previous Close,Pre Open Price,Gap %,Buy Quantity,Se
 2026-12-02,CGPOWER,2026-12-02T09:09:44+05:30,817.8,821.7,0.4768892149670023,35157,97811,7391,True,https://www.nseindia.in/api/market-data-pre-open
 2026-12-02,CHOLAFIN,2026-12-02T09:09:44+05:30,1801.8,1785.0,-0.9324009324009341,3788,6627,1902,True,https://www.nseindia.in/api/market-data-pre-open
 2026-12-02,CIPLA,2026-12-02T09:09:53+05:30,1455.6,1451.0,-0.31602088485847,8402,14832,4797,True,https://www.nseindia.in/api/market-data-pre-open
-2026-12-02,COALINDIA,2026-12-02T09:09:38+05:30,393.8,393.8,0.0,256723,314760,16611,True,https://www.nseindia.in/api/market-data-pre-open
+2026-12-02,COALINDIA,2026-12-02T09:09:44+05:30,393.8,395.75,0.4951752158456113,240080,298630,16643,True,https://www.nseindia.in/api/market-data-pre-open
 2026-12-02,COCHINSHIP,2026-12-02T09:09:53+05:30,1147.0,1147.0,0.0,14489,56471,2600,True,https://www.nseindia.in/api/market-data-pre-open
 2026-12-02,COFORGE,2026-12-02T09:09:43+05:30,2082.0,2062.0,-0.9606147934678178,16277,86852,6018,True,https://www.nseindia.in/api/market-data-pre-open
 2026-12-02,COLPAL,2026-12-02T09:09:54+05:30,1802.0,1800.0,-0.11098779134295356,3371,8554,241,True,https://www.nseindia.in/api/market-data-pre-open
