@@ -1,11 +1,11 @@
 {
   "version": "1.3",
-  "started": "2026-12-02T00:45:52.304192+05:30",
-  "finished": "2026-12-02T00:45:54.355529+05:30",
+  "started": "2026-12-02T10:12:34.336764+05:30",
+  "finished": "2026-12-02T10:12:37.383177+05:30",
   "collection_date": "2026-12-02",
   "saved": 1,
-  "unchanged": 4,
-  "failed_attempts": 1,
+  "unchanged": 5,
+  "failed_attempts": 0,
   "successful_sources": [
     "block",
     "bulk",
@@ -16,7 +16,7 @@
   "results": [
     {
       "source": "universe",
-      "status": "SAVED",
+      "status": "UNCHANGED",
       "records": 218,
       "actual_date": "2026-12-02",
       "sha256": "91b466e0fae971ab7f286f0175c0ccfcb3cbc0b8506088d8b3af2642402704b7",
@@ -46,11 +46,14 @@
     },
     {
       "source": "short",
-      "status": "FAILED",
-      "records": null,
+      "status": "SAVED",
+      "records": 92,
+      "fo_matched_current_universe": 51,
       "requested_date": "2026-12-02",
-      "actual_date": null,
-      "error": "HTTP 404"
+      "actual_date": "2026-12-01",
+      "date_match": false,
+      "sha256": "d3b9262d59a290086d10ee86c588cf05a4c19a89fd3e482170f771108fef18f0",
+      "error": ""
     },
     {
       "source": "short",
