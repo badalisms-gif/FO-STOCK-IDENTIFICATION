@@ -272,6 +272,12 @@ def quote_batch(token, keys):
 
             result[key] = item
 
+        if not result and keys:
+            return {}, (
+                "Quote response contained no matching instruments; "
+                f"requested={len(keys)}, returned={len(mapping)}"
+            )
+
         return result, ""
 
     except Exception as error:
