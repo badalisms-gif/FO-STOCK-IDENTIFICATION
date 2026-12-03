@@ -999,6 +999,16 @@ def build_performance(day):
 
     if not eligible:
 
+        coverages = [valid_quotes(scan, day)[1] for scan in scans]
+        print(json.dumps({
+            "Status": "INSUFFICIENT DATA",
+            "Session Date": day,
+            **diagnostics,
+            "Eligible Scans": 0,
+            "Maximum Coverage %": round(max(coverages, default=0) * 100, 2),
+            "Required Coverage %": MIN_COVERAGE * 100
+        }), flush=True)
+
         raise ValueError(
             "No sufficiently covered live scans"
         )
