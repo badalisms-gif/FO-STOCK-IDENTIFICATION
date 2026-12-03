@@ -1,0 +1,11 @@
+{
+  "Version": "2.6.0",
+  "Window": "AM",
+  "Started At": "2026-12-03T11:23:49.938433+05:30",
+  "Completed At": "2026-12-03T12:30:19.958596+05:30",
+  "Successful Live Scans": 133,
+  "Failed Scans": 0,
+  "Total Stock Rows": 28994,
+  "Status": "COLLECTION COMPLETED",
+  "Prediction Accuracy Verified": false
+}
