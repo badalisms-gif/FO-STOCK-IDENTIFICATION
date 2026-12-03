@@ -4,7 +4,6 @@
   "Attempted Stocks": 218,
   "Unattempted Stocks": 0,
   "Requested Sessions": [
-    "2026-11-02",
     "2026-11-03",
     "2026-11-04",
     "2026-11-05",
@@ -23,14 +22,15 @@
     "2026-11-26",
     "2026-11-27",
     "2026-11-30",
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02"
   ],
   "Baseline Ready Stocks": 218,
   "Minimum Required Sessions": 5,
   "Coverage %": 100.0,
   "Turnover Type": "ESTIMATED FROM MINUTE OHLC",
-  "Started At": "2026-12-02T21:09:54.313060+05:30",
-  "Completed At": "2026-12-02T21:18:51.825953+05:30",
+  "Started At": "2026-12-03T21:26:48.171488+05:30",
+  "Completed At": "2026-12-03T21:40:57.544127+05:30",
   "Independent NSE Cross Check": false,
   "Status": "COMPLETE",
   "Errors": [],
@@ -1344,6 +1344,6 @@
       "Baseline Ready": true
     }
   ],
-  "Archive SHA256": "2959c2037af39e73967608572054c84625dd010ffa15493963c4251a3bb0a152",
-  "Archive Path": "/home/runner/work/FO-STOCK-IDENTIFICATION/FO-STOCK-IDENTIFICATION/historical_data/stock_intelligence/intraday_baseline/2026-12-01/baseline.json.gz"
+  "Archive SHA256": "b6a432a867f2fc19f12aad519c48804ab5cc16dfd7da3adc1a599e7b944e928e",
+  "Archive Path": "/home/runner/work/FO-STOCK-IDENTIFICATION/FO-STOCK-IDENTIFICATION/historical_data/stock_intelligence/intraday_baseline/2026-12-02/baseline.json.gz"
 }
