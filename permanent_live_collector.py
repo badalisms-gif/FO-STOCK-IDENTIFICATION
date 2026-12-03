@@ -517,6 +517,8 @@ def main():
 
                     and snapshot["Stocks"]
 
+                    and snapshot["Summary"].get("fresh_stocks", 0) > 0
+
                 ):
 
                     records.append(snapshot)
@@ -548,6 +550,12 @@ def main():
                 else:
 
                     records.append(snapshot)
+
+                    if snapshot["Status"] == "LIVE":
+                        failed_scans += 1
+                        print("No fresh quotes; API errors:",
+                              safe_error(str(snapshot["Summary"].get("errors", []))),
+                              flush=True)
 
                     print(
 
