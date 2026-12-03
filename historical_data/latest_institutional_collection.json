@@ -1,7 +1,7 @@
 {
   "version": "1.5.4",
-  "collection_time": "2026-12-02T22:10:40.788861+05:30",
-  "latest_expected_date": "2026-12-02",
+  "collection_time": "2026-12-03T22:14:14.069506+05:30",
+  "latest_expected_date": "2026-12-03",
   "overall_status": "COMPLETE",
   "required_sources": [
     "participant_oi"
@@ -10,7 +10,6 @@
     "fii_dii_unverified"
   ],
   "successful_sources": [
-    "fii_dii_unverified",
     "participant_oi"
   ],
   "missing_sources": [],
@@ -19,14 +18,27 @@
   "participant_oi_latest_eligible": true,
   "combined_cash_required": false,
   "combined_cash_verified": false,
-  "unverified_cash_available": true,
+  "unverified_cash_available": false,
   "cash_eligible_for_analysis": false,
   "historical_oi_failed_attempts": 0,
-  "failed_attempts": 0,
+  "failed_attempts": 1,
   "results": [
     {
       "source": "participant_oi",
       "status": "SAVED",
+      "records": 4,
+      "actual_date": "2026-12-03",
+      "sha256": "2f0cc129f4619ef0215c23d43f458b91461014bbd9daf13f5e24171d6eb44776",
+      "error": "",
+      "validation_status": [
+        "VERIFIED_WITH_WARNING"
+      ],
+      "eligible_for_analysis": true,
+      "validation_warnings": "[{\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Call Long\", \"calculated\": 4789154, \"official\": 4789155, \"difference\": -1}, {\"type\": \"MARKET_BALANCE\", \"segment\": \"Index Call\", \"official_long\": 4789155, \"official_short\": 4789155, \"difference\": 0, \"participant_difference\": -1}]"
+    },
+    {
+      "source": "participant_oi",
+      "status": "UNCHANGED",
       "records": 4,
       "actual_date": "2026-12-02",
       "sha256": "011811024e46563883f7f5708ed4adc2a282266aa9d1fc5b413722eba1973b99",
@@ -77,30 +89,13 @@
       "validation_warnings": "[{\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Call Long\", \"calculated\": 6290509, \"official\": 6290510, \"difference\": -1}, {\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Call Short\", \"calculated\": 6290509, \"official\": 6290510, \"difference\": -1}, {\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Put Long\", \"calculated\": 4744214, \"official\": 4744213, \"difference\": 1}, {\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Put Short\", \"calculated\": 4744214, \"official\": 4744213, \"difference\": 1}]"
     },
     {
-      "source": "participant_oi",
-      "status": "UNCHANGED",
-      "records": 4,
-      "actual_date": "2026-11-26",
-      "sha256": "86b4443db33c958f2ec7762dafb8492b3c21ec9564cb8716125cc884181902c3",
-      "error": "",
-      "validation_status": [
-        "VERIFIED_WITH_WARNING"
-      ],
-      "eligible_for_analysis": true,
-      "validation_warnings": "[{\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Put Long\", \"calculated\": 4638143, \"official\": 4638142, \"difference\": 1}, {\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Put Short\", \"calculated\": 4638143, \"official\": 4638142, \"difference\": 1}]"
-    },
-    {
       "source": "fii_dii_unverified",
-      "status": "SAVED",
-      "records": 2,
-      "actual_date": "2026-12-02",
-      "sha256": "d4f4423382eb077b6191712d93379ae6226bd3779bd85407ac6c64f8462035bc",
-      "error": "",
-      "validation_status": [
-        "SCOPE_UNVERIFIED"
-      ],
-      "eligible_for_analysis": false,
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-03",
+      "error": "NSE cash API unavailable: https://www.nseindia.com/api/fiidiiTradeReact: 403 Client Error: Forbidden for url: https://www.nseindia.in/api/fiidiiTradeReact | https://www.nseindia.in/api/fiidiiTradeReact: 403 Client Error: Forbidden for url: https://www.nseindia.in/api/fiidiiTradeReact",
       "scope_verified": false,
+      "eligible_for_analysis": false,
       "optional_source": true
     }
   ]
