@@ -1,7 +1,7 @@
 {
   "version": "1.5.4",
-  "collection_time": "2026-12-03T22:14:14.069506+05:30",
-  "latest_expected_date": "2026-12-03",
+  "collection_time": "2026-12-04T21:06:49.147861+05:30",
+  "latest_expected_date": "2026-12-04",
   "overall_status": "COMPLETE",
   "required_sources": [
     "participant_oi"
@@ -10,6 +10,7 @@
     "fii_dii_unverified"
   ],
   "successful_sources": [
+    "fii_dii_unverified",
     "participant_oi"
   ],
   "missing_sources": [],
@@ -18,14 +19,27 @@
   "participant_oi_latest_eligible": true,
   "combined_cash_required": false,
   "combined_cash_verified": false,
-  "unverified_cash_available": false,
+  "unverified_cash_available": true,
   "cash_eligible_for_analysis": false,
   "historical_oi_failed_attempts": 0,
-  "failed_attempts": 1,
+  "failed_attempts": 0,
   "results": [
     {
       "source": "participant_oi",
       "status": "SAVED",
+      "records": 4,
+      "actual_date": "2026-12-04",
+      "sha256": "c25c2b750a67c5ac07237f93ece99d93946ae3f844e6b5eda27f9aba66aad9a7",
+      "error": "",
+      "validation_status": [
+        "VERIFIED_WITH_WARNING"
+      ],
+      "eligible_for_analysis": true,
+      "validation_warnings": "[{\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Call Long\", \"calculated\": 5213418, \"official\": 5213417, \"difference\": 1}, {\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Put Long\", \"calculated\": 5142605, \"official\": 5142606, \"difference\": -1}, {\"type\": \"MARKET_BALANCE\", \"segment\": \"Index Call\", \"official_long\": 5213417, \"official_short\": 5213417, \"difference\": 0, \"participant_difference\": 1}, {\"type\": \"MARKET_BALANCE\", \"segment\": \"Index Put\", \"official_long\": 5142606, \"official_short\": 5142606, \"difference\": 0, \"participant_difference\": -1}]"
+    },
+    {
+      "source": "participant_oi",
+      "status": "UNCHANGED",
       "records": 4,
       "actual_date": "2026-12-03",
       "sha256": "2f0cc129f4619ef0215c23d43f458b91461014bbd9daf13f5e24171d6eb44776",
@@ -76,26 +90,17 @@
       "validation_warnings": "[{\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Call Long\", \"calculated\": 5249459, \"official\": 5249460, \"difference\": -1}, {\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Put Long\", \"calculated\": 6169201, \"official\": 6169202, \"difference\": -1}, {\"type\": \"MARKET_BALANCE\", \"segment\": \"Index Call\", \"official_long\": 5249460, \"official_short\": 5249460, \"difference\": 0, \"participant_difference\": -1}, {\"type\": \"MARKET_BALANCE\", \"segment\": \"Index Put\", \"official_long\": 6169202, \"official_short\": 6169202, \"difference\": 0, \"participant_difference\": -1}]"
     },
     {
-      "source": "participant_oi",
-      "status": "UNCHANGED",
-      "records": 4,
-      "actual_date": "2026-11-27",
-      "sha256": "890d831c9b56f74007f385353308517ea1bfd8a768971508eefabaf6a3977409",
+      "source": "fii_dii_unverified",
+      "status": "SAVED",
+      "records": 2,
+      "actual_date": "2026-12-04",
+      "sha256": "01639e671879114b8f9de612f801c304ec3379789ba2685490e00d50c3ae601b",
       "error": "",
       "validation_status": [
-        "VERIFIED_WITH_WARNING"
+        "SCOPE_UNVERIFIED"
       ],
-      "eligible_for_analysis": true,
-      "validation_warnings": "[{\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Call Long\", \"calculated\": 6290509, \"official\": 6290510, \"difference\": -1}, {\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Call Short\", \"calculated\": 6290509, \"official\": 6290510, \"difference\": -1}, {\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Put Long\", \"calculated\": 4744214, \"official\": 4744213, \"difference\": 1}, {\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Put Short\", \"calculated\": 4744214, \"official\": 4744213, \"difference\": 1}]"
-    },
-    {
-      "source": "fii_dii_unverified",
-      "status": "FAILED",
-      "records": null,
-      "requested_date": "2026-12-03",
-      "error": "NSE cash API unavailable: https://www.nseindia.com/api/fiidiiTradeReact: 403 Client Error: Forbidden for url: https://www.nseindia.in/api/fiidiiTradeReact | https://www.nseindia.in/api/fiidiiTradeReact: 403 Client Error: Forbidden for url: https://www.nseindia.in/api/fiidiiTradeReact",
-      "scope_verified": false,
       "eligible_for_analysis": false,
+      "scope_verified": false,
       "optional_source": true
     }
   ]
