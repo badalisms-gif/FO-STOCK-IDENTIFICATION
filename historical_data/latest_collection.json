@@ -1,10 +1,10 @@
 {
   "version": "1.3",
-  "started": "2026-12-05T09:07:54.048921+05:30",
-  "finished": "2026-12-05T09:07:56.326715+05:30",
+  "started": "2026-12-05T20:38:13.446967+05:30",
+  "finished": "2026-12-05T20:38:15.103625+05:30",
   "collection_date": "2026-12-05",
-  "saved": 1,
-  "unchanged": 5,
+  "saved": 0,
+  "unchanged": 6,
   "failed_attempts": 0,
   "successful_sources": [
     "block",
@@ -16,7 +16,7 @@
   "results": [
     {
       "source": "universe",
-      "status": "SAVED",
+      "status": "UNCHANGED",
       "records": 218,
       "actual_date": "2026-12-05",
       "sha256": "91b466e0fae971ab7f286f0175c0ccfcb3cbc0b8506088d8b3af2642402704b7",
