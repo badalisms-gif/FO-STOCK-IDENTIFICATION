@@ -1,0 +1,11 @@
+{
+  "version": "1.6.0",
+  "source": "pre_market",
+  "report_date": "2026-12-07",
+  "records": 218,
+  "sha256": "8766df50a961766525ad3eaf7dc7f335acb30912c39a83f97cff7f3cee9fe41d",
+  "checked_at": "2026-12-07T10:12:11.534048+05:30",
+  "raw_records": 218,
+  "rejected_records": 0,
+  "coverage_verified": false
+}

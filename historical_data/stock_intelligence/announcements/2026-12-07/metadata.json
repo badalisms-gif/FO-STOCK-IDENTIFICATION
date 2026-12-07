@@ -1,0 +1,13 @@
+{
+  "version": "1.6.0",
+  "source": "announcements",
+  "report_date": "2026-12-07",
+  "records": 479,
+  "sha256": "c9f052b92b262306be119ffee8dcb52e093a93ab7055d849ec99852bcb210aff",
+  "checked_at": "2026-12-07T10:12:09.175719+05:30",
+  "raw_records": 2275,
+  "rejected_records": 0,
+  "coverage_verified": false,
+  "lookback_start": "2026-11-30",
+  "lookback_end": "2026-12-07"
+}
