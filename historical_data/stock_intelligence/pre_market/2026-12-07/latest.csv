@@ -118,7 +118,7 @@ Report Date,Symbol,Timestamp,Previous Close,Pre Open Price,Gap %,Buy Quantity,Se
 2026-12-07,KPITTECH,2026-12-07T09:09:15+05:30,511.4,511.4,0.0,27819,60240,6260,True,https://www.nseindia.in/api/market-data-pre-open
 2026-12-07,LAURUSLABS,2026-12-07T09:09:00+05:30,2592.0,2595.1,0.11959876543210513,32481,33865,7323,True,https://www.nseindia.in/api/market-data-pre-open
 2026-12-07,LICHSGFIN,2026-12-07T09:09:15+05:30,604.0,602.55,-0.2400662251655694,22591,48206,1225,True,https://www.nseindia.in/api/market-data-pre-open
-2026-12-07,LICI,2026-12-07T09:09:01+05:30,405.0,407.95,0.728395061728393,65561,381028,101716,True,https://www.nseindia.in/api/market-data-pre-open
+2026-12-07,LICI,2026-12-07T09:09:00+05:30,405.0,405.0,0.0,167277,482744,101716,True,https://www.nseindia.in/api/market-data-pre-open
 2026-12-07,LODHA,2026-12-07T09:09:01+05:30,1244.0,1235.1,-0.7154340836012962,5210,32223,1883,True,https://www.nseindia.in/api/market-data-pre-open
 2026-12-07,LT,2026-12-07T09:09:01+05:30,4110.7,4100.0,-0.2602962999002534,11131,53694,4624,True,https://www.nseindia.in/api/market-data-pre-open
 2026-12-07,LTF,2026-12-07T09:09:02+05:30,263.3,264.2,0.3418154196733747,42790,67972,6024,True,https://www.nseindia.in/api/market-data-pre-open
@@ -152,7 +152,7 @@ Report Date,Symbol,Timestamp,Previous Close,Pre Open Price,Gap %,Buy Quantity,Se
 2026-12-07,OFSS,2026-12-07T09:09:00+05:30,9453.0,9485.0,0.33851687295038957,1873,4320,517,True,https://www.nseindia.in/api/market-data-pre-open
 2026-12-07,OIL,2026-12-07T09:09:15+05:30,425.7,426.8,0.25839793281654533,43545,40683,2455,True,https://www.nseindia.in/api/market-data-pre-open
 2026-12-07,ONGC,2026-12-07T09:09:01+05:30,222.13,222.13,0.0,228999,597395,29130,True,https://www.nseindia.in/api/market-data-pre-open
-2026-12-07,PAGEIND,2026-12-07T09:09:01+05:30,31200.0,31250.0,0.1602564102564097,348,2591,33,True,https://www.nseindia.in/api/market-data-pre-open
+2026-12-07,PAGEIND,2026-12-07T09:09:00+05:30,31200.0,31200.0,0.0,381,2624,33,True,https://www.nseindia.in/api/market-data-pre-open
 2026-12-07,PATANJALI,2026-12-07T09:09:01+05:30,393.0,394.0,0.2544529262086481,15743,57019,32226,True,https://www.nseindia.in/api/market-data-pre-open
 2026-12-07,PAYTM,2026-12-07T09:09:01+05:30,1745.0,1740.1,-0.2808022922636155,19419,53842,4342,True,https://www.nseindia.in/api/market-data-pre-open
 2026-12-07,PERSISTENT,2026-12-07T09:09:00+05:30,6160.0,6204.5,0.7224025974025938,2220,9975,417,True,https://www.nseindia.in/api/market-data-pre-open

@@ -3,8 +3,8 @@
   "source": "pre_market",
   "report_date": "2026-12-07",
   "records": 218,
-  "sha256": "8766df50a961766525ad3eaf7dc7f335acb30912c39a83f97cff7f3cee9fe41d",
-  "checked_at": "2026-12-07T10:12:11.534048+05:30",
+  "sha256": "bfbbaf8b31e15f1ac682ddbc01056cc76bfe09190b9d01bad52ea0fc3e3035c5",
+  "checked_at": "2026-12-07T20:11:15.100957+05:30",
   "raw_records": 218,
   "rejected_records": 0,
   "coverage_verified": false
