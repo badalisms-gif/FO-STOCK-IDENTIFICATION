@@ -1,0 +1,89 @@
+{
+  "version": "1.5",
+  "collection_time": "2026-12-07T21:11:29.066887+05:30",
+  "successful_sources": [],
+  "missing_sources": [
+    "fii_dii",
+    "futures",
+    "participant_oi"
+  ],
+  "results": [
+    {
+      "source": "futures",
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-07",
+      "error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261207_F_0000.csv.zip"
+    },
+    {
+      "source": "participant_oi",
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-07",
+      "error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/nsccl/fao_participant_oi_07122026.csv"
+    },
+    {
+      "source": "futures",
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-04",
+      "error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261204_F_0000.csv.zip"
+    },
+    {
+      "source": "participant_oi",
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-04",
+      "error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/nsccl/fao_participant_oi_04122026.csv"
+    },
+    {
+      "source": "futures",
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-03",
+      "error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261203_F_0000.csv.zip"
+    },
+    {
+      "source": "participant_oi",
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-03",
+      "error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/nsccl/fao_participant_oi_03122026.csv"
+    },
+    {
+      "source": "futures",
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-02",
+      "error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261202_F_0000.csv.zip"
+    },
+    {
+      "source": "participant_oi",
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-02",
+      "error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/nsccl/fao_participant_oi_02122026.csv"
+    },
+    {
+      "source": "futures",
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-01",
+      "error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261201_F_0000.csv.zip"
+    },
+    {
+      "source": "participant_oi",
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-01",
+      "error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/nsccl/fao_participant_oi_01122026.csv"
+    },
+    {
+      "source": "fii_dii",
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-07",
+      "error": "403 Client Error: Forbidden for url: https://www.nseindia.com/"
+    }
+  ]
+}
