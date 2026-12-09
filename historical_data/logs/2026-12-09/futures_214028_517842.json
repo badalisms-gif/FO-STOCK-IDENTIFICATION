@@ -1,0 +1,95 @@
+{
+  "version": "1.5",
+  "collection_time": "2026-12-09T21:40:28.517326+05:30",
+  "successful_sources": [
+    "futures"
+  ],
+  "missing_sources": [
+    "fii_dii",
+    "participant_oi"
+  ],
+  "results": [
+    {
+      "source": "futures",
+      "status": "SAVED",
+      "records": 651,
+      "actual_date": "2026-12-09",
+      "sha256": "f89ac5b71b9c23e3d5793f93ab77c72e791129154aa5e9a0a32f3f408dc06f0d",
+      "error": ""
+    },
+    {
+      "source": "participant_oi",
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-09",
+      "error": "Participant report date unverified"
+    },
+    {
+      "source": "futures",
+      "status": "UNCHANGED",
+      "records": 651,
+      "actual_date": "2026-12-08",
+      "sha256": "0f1798b08a6995392417703716fa5080e5ef77ff86764dea7c0bac769d74e46b",
+      "error": ""
+    },
+    {
+      "source": "participant_oi",
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-08",
+      "error": "Participant report date unverified"
+    },
+    {
+      "source": "futures",
+      "status": "UNCHANGED",
+      "records": 651,
+      "actual_date": "2026-12-07",
+      "sha256": "5df165114551400f15381d5b6ed64599627c180b19a2b4c60fc1f878f50898d9",
+      "error": ""
+    },
+    {
+      "source": "participant_oi",
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-07",
+      "error": "Participant report date unverified"
+    },
+    {
+      "source": "futures",
+      "status": "UNCHANGED",
+      "records": 651,
+      "actual_date": "2026-12-04",
+      "sha256": "2ab9054a1287b4fffbc6bd59592b61daaf34d184b8fd012dfce6bc41e4c8d2ae",
+      "error": ""
+    },
+    {
+      "source": "participant_oi",
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-04",
+      "error": "Participant report date unverified"
+    },
+    {
+      "source": "futures",
+      "status": "UNCHANGED",
+      "records": 651,
+      "actual_date": "2026-12-03",
+      "sha256": "67079287511443851c7034f10fb791f0ab1e41c94dea54100602389966a3571c",
+      "error": ""
+    },
+    {
+      "source": "participant_oi",
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-03",
+      "error": "Participant report date unverified"
+    },
+    {
+      "source": "fii_dii",
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-09",
+      "error": "403 Client Error: Forbidden for url: https://www.nseindia.com/"
+    }
+  ]
+}
