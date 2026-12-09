@@ -1,0 +1,10 @@
+{
+  "source": "bulk",
+  "report_date": "2026-12-09",
+  "requested_date": "2026-12-09",
+  "origin": "NSE automatic",
+  "version": "1.3",
+  "sha256": "547eb41e5361de2b8365c52d2ebfc7fd080ee5ccc943bc6c2abc61ac5b8c5a18",
+  "records": 244,
+  "saved_at": "2026-12-09T21:34:54.434972+05:30"
+}
