@@ -1,7 +1,7 @@
 {
   "version": "1.5.4",
-  "collection_time": "2026-12-09T21:40:18.732888+05:30",
-  "latest_expected_date": "2026-12-09",
+  "collection_time": "2026-12-10T21:39:43.815560+05:30",
+  "latest_expected_date": "2026-12-10",
   "overall_status": "COMPLETE",
   "required_sources": [
     "participant_oi"
@@ -27,6 +27,19 @@
     {
       "source": "participant_oi",
       "status": "SAVED",
+      "records": 4,
+      "actual_date": "2026-12-10",
+      "sha256": "d998a31d2f41f14d07a362f64f522e99f26a10e9418cb2055fe5245d9f57da1d",
+      "error": "",
+      "validation_status": [
+        "VERIFIED_WITH_WARNING"
+      ],
+      "eligible_for_analysis": true,
+      "validation_warnings": "[{\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Put Long\", \"calculated\": 4540469, \"official\": 4540468, \"difference\": 1}, {\"type\": \"MARKET_BALANCE\", \"segment\": \"Index Put\", \"official_long\": 4540468, \"official_short\": 4540468, \"difference\": 0, \"participant_difference\": 1}]"
+    },
+    {
+      "source": "participant_oi",
+      "status": "UNCHANGED",
       "records": 4,
       "actual_date": "2026-12-09",
       "sha256": "ddf727b036bab8bc4df74321007eae6123a7b443dbd6f99c5f9d8fa4932b5ab6",
@@ -77,24 +90,11 @@
       "validation_warnings": "[{\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Call Long\", \"calculated\": 5213418, \"official\": 5213417, \"difference\": 1}, {\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Put Long\", \"calculated\": 5142605, \"official\": 5142606, \"difference\": -1}, {\"type\": \"MARKET_BALANCE\", \"segment\": \"Index Call\", \"official_long\": 5213417, \"official_short\": 5213417, \"difference\": 0, \"participant_difference\": 1}, {\"type\": \"MARKET_BALANCE\", \"segment\": \"Index Put\", \"official_long\": 5142606, \"official_short\": 5142606, \"difference\": 0, \"participant_difference\": -1}]"
     },
     {
-      "source": "participant_oi",
-      "status": "UNCHANGED",
-      "records": 4,
-      "actual_date": "2026-12-03",
-      "sha256": "2f0cc129f4619ef0215c23d43f458b91461014bbd9daf13f5e24171d6eb44776",
-      "error": "",
-      "validation_status": [
-        "VERIFIED_WITH_WARNING"
-      ],
-      "eligible_for_analysis": true,
-      "validation_warnings": "[{\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Call Long\", \"calculated\": 4789154, \"official\": 4789155, \"difference\": -1}, {\"type\": \"MARKET_BALANCE\", \"segment\": \"Index Call\", \"official_long\": 4789155, \"official_short\": 4789155, \"difference\": 0, \"participant_difference\": -1}]"
-    },
-    {
       "source": "fii_dii_unverified",
       "status": "SAVED",
       "records": 2,
-      "actual_date": "2026-12-09",
-      "sha256": "04eb86c7517e35a07d1107a016c8edfbca6bb83001c11879ee594016fccee071",
+      "actual_date": "2026-12-10",
+      "sha256": "b5ebbf02b9b6658fecf22e9f757d52ef4d89d6b0bee6764e08d015142fe90cf3",
       "error": "",
       "validation_status": [
         "SCOPE_UNVERIFIED"
