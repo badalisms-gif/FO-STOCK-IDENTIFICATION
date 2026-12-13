@@ -1,0 +1,70 @@
+{
+  "version": "1.3",
+  "started": "2026-12-13T21:07:17.649505+05:30",
+  "finished": "2026-12-13T21:07:19.986595+05:30",
+  "collection_date": "2026-12-13",
+  "saved": 0,
+  "unchanged": 5,
+  "failed_attempts": 0,
+  "successful_sources": [
+    "block",
+    "bulk",
+    "short",
+    "universe"
+  ],
+  "missing_sources": [],
+  "results": [
+    {
+      "source": "universe",
+      "status": "UNCHANGED",
+      "records": 218,
+      "actual_date": "2026-12-13",
+      "sha256": "91b466e0fae971ab7f286f0175c0ccfcb3cbc0b8506088d8b3af2642402704b7",
+      "error": ""
+    },
+    {
+      "source": "bulk",
+      "status": "UNCHANGED",
+      "records": 141,
+      "fo_matched_current_universe": 4,
+      "requested_date": "2026-12-13",
+      "actual_date": "2026-12-11",
+      "date_match": false,
+      "sha256": "c8ccda105f7fba9ccb524827c2d1144c52bcbeba71226329bea79f2ac4b95ddc",
+      "error": ""
+    },
+    {
+      "source": "block",
+      "status": "UNCHANGED",
+      "records": 3,
+      "fo_matched_current_universe": 0,
+      "requested_date": "2026-12-13",
+      "actual_date": "2026-12-11",
+      "date_match": false,
+      "sha256": "34dbe8c88339f36dfa8128faa9f42e39d27d4a5ed9b2f1b849c2f6356fb72cba",
+      "error": ""
+    },
+    {
+      "source": "short",
+      "status": "UNCHANGED",
+      "records": 52,
+      "fo_matched_current_universe": 33,
+      "requested_date": "2026-12-11",
+      "actual_date": "2026-12-10",
+      "date_match": false,
+      "sha256": "64273db43c83a21c860fa4901aa4762a61adf12a1cdbd26377c81bb55ea2b636",
+      "error": ""
+    },
+    {
+      "source": "short",
+      "status": "UNCHANGED",
+      "records": 81,
+      "fo_matched_current_universe": 40,
+      "requested_date": "2026-12-10",
+      "actual_date": "2026-12-09",
+      "date_match": false,
+      "sha256": "e9f054fe12a7fff450c6a8c93a9d563a2b41c44ae1df5d7b6386ea1113c25eb8",
+      "error": ""
+    }
+  ]
+}
