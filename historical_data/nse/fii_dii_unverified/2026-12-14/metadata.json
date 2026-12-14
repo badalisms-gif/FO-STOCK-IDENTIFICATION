@@ -1,0 +1,10 @@
+{
+  "source": "fii_dii_unverified",
+  "report_date": "2026-12-14",
+  "origin": "https://www.nseindia.com/api/fiidiiTradeReact",
+  "engine_version": "1.5",
+  "version": "1.3",
+  "sha256": "60a303a959ebb64943d7bdffa5d3cce903d4e3c6cd0820fbd51d4f522540cc78",
+  "records": 2,
+  "saved_at": "2026-12-14T21:43:42.809514+05:30"
+}
