@@ -1,7 +1,7 @@
 {
   "version": "1.5.4",
-  "collection_time": "2026-12-17T20:45:40.783540+05:30",
-  "latest_expected_date": "2026-12-17",
+  "collection_time": "2026-12-18T20:44:52.366253+05:30",
+  "latest_expected_date": "2026-12-18",
   "overall_status": "COMPLETE",
   "required_sources": [
     "participant_oi"
@@ -27,6 +27,19 @@
     {
       "source": "participant_oi",
       "status": "SAVED",
+      "records": 4,
+      "actual_date": "2026-12-18",
+      "sha256": "80921cfc8995a2bae0b09668cc05beb5812d161ae919b805e42d1d6d5a0c0be4",
+      "error": "",
+      "validation_status": [
+        "VERIFIED_WITH_WARNING"
+      ],
+      "eligible_for_analysis": true,
+      "validation_warnings": "[{\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Call Short\", \"calculated\": 5387928, \"official\": 5387929, \"difference\": -1}, {\"type\": \"MARKET_BALANCE\", \"segment\": \"Index Call\", \"official_long\": 5387929, \"official_short\": 5387929, \"difference\": 0, \"participant_difference\": 1}]"
+    },
+    {
+      "source": "participant_oi",
+      "status": "UNCHANGED",
       "records": 4,
       "actual_date": "2026-12-17",
       "sha256": "dc5c3f3399cebbc15f2e1d011616418d11fb558a83bb3075203754da0afb57ae",
@@ -77,24 +90,11 @@
       "validation_warnings": "[]"
     },
     {
-      "source": "participant_oi",
-      "status": "UNCHANGED",
-      "records": 4,
-      "actual_date": "2026-12-11",
-      "sha256": "ed6ebd00453d3bc45ef37376dee8e9f0659f1f107b68597864e708cc3a676c84",
-      "error": "",
-      "validation_status": [
-        "VERIFIED_WITH_WARNING"
-      ],
-      "eligible_for_analysis": true,
-      "validation_warnings": "[{\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Put Short\", \"calculated\": 6023127, \"official\": 6023128, \"difference\": -1}, {\"type\": \"MARKET_BALANCE\", \"segment\": \"Index Put\", \"official_long\": 6023128, \"official_short\": 6023128, \"difference\": 0, \"participant_difference\": 1}]"
-    },
-    {
       "source": "fii_dii_unverified",
       "status": "SAVED",
       "records": 2,
-      "actual_date": "2026-12-17",
-      "sha256": "a27d49af3ea9d9542a50553a82a6090c7a9d700523975467db063ce10fa2593f",
+      "actual_date": "2026-12-18",
+      "sha256": "32864abf63ebdd2ebb0413d15ae91f887c296e606875fa352e59a5469d63c9ea",
       "error": "",
       "validation_status": [
         "SCOPE_UNVERIFIED"
