@@ -1,0 +1,12 @@
+{
+  "version": "1.6.0",
+  "source": "cash_bhavcopy",
+  "report_date": "2026-12-18",
+  "records": 218,
+  "sha256": "374d4a6d07649670113da6006e29d9b75fda14705356109104a36007a3d7c540",
+  "checked_at": "2026-12-18T19:46:43.348794+05:30",
+  "universe_size": 218,
+  "covered_stocks": 218,
+  "eligible_stocks": 218,
+  "coverage_verified": true
+}
