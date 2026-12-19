@@ -1,10 +1,10 @@
 {
   "version": "1.3",
-  "started": "2026-12-18T23:28:58.716889+05:30",
-  "finished": "2026-12-18T23:29:01.717694+05:30",
-  "collection_date": "2026-12-18",
-  "saved": 0,
-  "unchanged": 7,
+  "started": "2026-12-19T08:42:22.286554+05:30",
+  "finished": "2026-12-19T08:42:25.117653+05:30",
+  "collection_date": "2026-12-19",
+  "saved": 1,
+  "unchanged": 5,
   "failed_attempts": 0,
   "successful_sources": [
     "block",
@@ -16,9 +16,9 @@
   "results": [
     {
       "source": "universe",
-      "status": "UNCHANGED",
+      "status": "SAVED",
       "records": 218,
-      "actual_date": "2026-12-18",
+      "actual_date": "2026-12-19",
       "sha256": "91b466e0fae971ab7f286f0175c0ccfcb3cbc0b8506088d8b3af2642402704b7",
       "error": ""
     },
@@ -27,9 +27,9 @@
       "status": "UNCHANGED",
       "records": 165,
       "fo_matched_current_universe": 2,
-      "requested_date": "2026-12-18",
+      "requested_date": "2026-12-19",
       "actual_date": "2026-12-18",
-      "date_match": true,
+      "date_match": false,
       "sha256": "e69be0bc6588b6ec7ea1c70f9ad3fbd781bd5609399db14ad24918e065c6df30",
       "error": ""
     },
@@ -38,9 +38,9 @@
       "status": "UNCHANGED",
       "records": 20,
       "fo_matched_current_universe": 0,
-      "requested_date": "2026-12-18",
+      "requested_date": "2026-12-19",
       "actual_date": "2026-12-18",
-      "date_match": true,
+      "date_match": false,
       "sha256": "4e5e47ecc50b778afd9de2594fe4766b6304c2110cbc5b5cc2d7bb7e96737b78",
       "error": ""
     },
@@ -75,17 +75,6 @@
       "actual_date": "2026-12-15",
       "date_match": false,
       "sha256": "9db11c9c2c4404b29e4ecb57c9cca4001bcf2fe708044b84e561cf1149137daf",
-      "error": ""
-    },
-    {
-      "source": "short",
-      "status": "UNCHANGED",
-      "records": 83,
-      "fo_matched_current_universe": 41,
-      "requested_date": "2026-12-15",
-      "actual_date": "2026-12-14",
-      "date_match": false,
-      "sha256": "96d4bc0f16ff822a6dba041148843d66f4ddbfb676d7d42eb5fec960c06157c7",
       "error": ""
     }
   ]
