@@ -1,7 +1,7 @@
 {
   "version": "1.5.4",
-  "collection_time": "2026-12-18T20:44:52.366253+05:30",
-  "latest_expected_date": "2026-12-18",
+  "collection_time": "2026-12-21T20:47:41.382972+05:30",
+  "latest_expected_date": "2026-12-21",
   "overall_status": "COMPLETE",
   "required_sources": [
     "participant_oi"
@@ -27,6 +27,19 @@
     {
       "source": "participant_oi",
       "status": "SAVED",
+      "records": 4,
+      "actual_date": "2026-12-21",
+      "sha256": "5cd6b791150da89f2db790a4c2e03540064e34b2b84c11b8e48a075243113253",
+      "error": "",
+      "validation_status": [
+        "VERIFIED"
+      ],
+      "eligible_for_analysis": true,
+      "validation_warnings": "[]"
+    },
+    {
+      "source": "participant_oi",
+      "status": "UNCHANGED",
       "records": 4,
       "actual_date": "2026-12-18",
       "sha256": "80921cfc8995a2bae0b09668cc05beb5812d161ae919b805e42d1d6d5a0c0be4",
@@ -77,24 +90,11 @@
       "validation_warnings": "[{\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Call Long\", \"calculated\": 3748317, \"official\": 3748318, \"difference\": -1}, {\"type\": \"MARKET_BALANCE\", \"segment\": \"Index Call\", \"official_long\": 3748318, \"official_short\": 3748318, \"difference\": 0, \"participant_difference\": -1}]"
     },
     {
-      "source": "participant_oi",
-      "status": "UNCHANGED",
-      "records": 4,
-      "actual_date": "2026-12-14",
-      "sha256": "c3278b8dd1f8b5731ded035acc1c86b8eec7620b275664a58e076ea7feab2c04",
-      "error": "",
-      "validation_status": [
-        "VERIFIED"
-      ],
-      "eligible_for_analysis": true,
-      "validation_warnings": "[]"
-    },
-    {
       "source": "fii_dii_unverified",
       "status": "SAVED",
       "records": 2,
-      "actual_date": "2026-12-18",
-      "sha256": "32864abf63ebdd2ebb0413d15ae91f887c296e606875fa352e59a5469d63c9ea",
+      "actual_date": "2026-12-21",
+      "sha256": "1c0095c96ad91639d9962737bdd84507a4317e8a6032b94438d1df41eb2c498f",
       "error": "",
       "validation_status": [
         "SCOPE_UNVERIFIED"
