@@ -1,10 +1,10 @@
 {
   "version": "1.3",
-  "started": "2026-12-21T20:43:44.640967+05:30",
-  "finished": "2026-12-21T20:43:46.810555+05:30",
+  "started": "2026-12-21T23:36:43.351372+05:30",
+  "finished": "2026-12-21T23:36:45.450345+05:30",
   "collection_date": "2026-12-21",
-  "saved": 2,
-  "unchanged": 2,
+  "saved": 0,
+  "unchanged": 4,
   "failed_attempts": 1,
   "successful_sources": [
     "bulk",
@@ -25,7 +25,7 @@
     },
     {
       "source": "bulk",
-      "status": "SAVED",
+      "status": "UNCHANGED",
       "records": 107,
       "fo_matched_current_universe": 4,
       "requested_date": "2026-12-21",
@@ -44,7 +44,7 @@
     },
     {
       "source": "short",
-      "status": "SAVED",
+      "status": "UNCHANGED",
       "records": 110,
       "fo_matched_current_universe": 74,
       "requested_date": "2026-12-21",
