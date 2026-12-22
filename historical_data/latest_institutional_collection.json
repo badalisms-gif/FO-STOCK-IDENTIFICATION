@@ -1,8 +1,8 @@
 {
   "version": "1.5.4",
-  "collection_time": "2026-12-21T20:47:41.382972+05:30",
-  "latest_expected_date": "2026-12-21",
-  "overall_status": "COMPLETE",
+  "collection_time": "2026-12-23T02:00:08.358795+05:30",
+  "latest_expected_date": "2026-12-23",
+  "overall_status": "PARTIAL",
   "required_sources": [
     "participant_oi"
   ],
@@ -10,23 +10,44 @@
     "fii_dii_unverified"
   ],
   "successful_sources": [
-    "fii_dii_unverified",
     "participant_oi"
   ],
   "missing_sources": [],
-  "latest_missing_sources": [],
-  "participant_oi_latest_available": true,
-  "participant_oi_latest_eligible": true,
+  "latest_missing_sources": [
+    "participant_oi"
+  ],
+  "participant_oi_latest_available": false,
+  "participant_oi_latest_eligible": false,
   "combined_cash_required": false,
   "combined_cash_verified": false,
-  "unverified_cash_available": true,
+  "unverified_cash_available": false,
   "cash_eligible_for_analysis": false,
-  "historical_oi_failed_attempts": 0,
-  "failed_attempts": 0,
+  "historical_oi_failed_attempts": 1,
+  "failed_attempts": 2,
   "results": [
     {
       "source": "participant_oi",
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-23",
+      "error": "404 Client Error: Not Found for url: https://nsearchives.nseindia.com/content/nsccl/fao_participant_oi_23122026.csv"
+    },
+    {
+      "source": "participant_oi",
       "status": "SAVED",
+      "records": 4,
+      "actual_date": "2026-12-22",
+      "sha256": "b9b9c9c3e48b70740188cb53037c5be35154b428eb77dfe8223dacb00a598edc",
+      "error": "",
+      "validation_status": [
+        "VERIFIED_WITH_WARNING"
+      ],
+      "eligible_for_analysis": true,
+      "validation_warnings": "[{\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Put Long\", \"calculated\": 3494740, \"official\": 3494739, \"difference\": 1}, {\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Put Short\", \"calculated\": 3494740, \"official\": 3494739, \"difference\": 1}]"
+    },
+    {
+      "source": "participant_oi",
+      "status": "UNCHANGED",
       "records": 4,
       "actual_date": "2026-12-21",
       "sha256": "5cd6b791150da89f2db790a4c2e03540064e34b2b84c11b8e48a075243113253",
@@ -64,43 +85,13 @@
       "validation_warnings": "[]"
     },
     {
-      "source": "participant_oi",
-      "status": "UNCHANGED",
-      "records": 4,
-      "actual_date": "2026-12-16",
-      "sha256": "5c3884c01fc33beba37235bccf7f47945624880591f7af781bfa1a2d361c4ed0",
-      "error": "",
-      "validation_status": [
-        "VERIFIED_WITH_WARNING"
-      ],
-      "eligible_for_analysis": true,
-      "validation_warnings": "[{\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Call Short\", \"calculated\": 5169579, \"official\": 5169578, \"difference\": 1}, {\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Put Long\", \"calculated\": 4073746, \"official\": 4073745, \"difference\": 1}, {\"type\": \"MARKET_BALANCE\", \"segment\": \"Index Call\", \"official_long\": 5169578, \"official_short\": 5169578, \"difference\": 0, \"participant_difference\": -1}, {\"type\": \"MARKET_BALANCE\", \"segment\": \"Index Put\", \"official_long\": 4073745, \"official_short\": 4073745, \"difference\": 0, \"participant_difference\": 1}]"
-    },
-    {
-      "source": "participant_oi",
-      "status": "UNCHANGED",
-      "records": 4,
-      "actual_date": "2026-12-15",
-      "sha256": "a0c152396d6aea1b6797613d6f0f68ce7d013b805245d4385f6b67d300f1c0e5",
-      "error": "",
-      "validation_status": [
-        "VERIFIED_WITH_WARNING"
-      ],
-      "eligible_for_analysis": true,
-      "validation_warnings": "[{\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Call Long\", \"calculated\": 3748317, \"official\": 3748318, \"difference\": -1}, {\"type\": \"MARKET_BALANCE\", \"segment\": \"Index Call\", \"official_long\": 3748318, \"official_short\": 3748318, \"difference\": 0, \"participant_difference\": -1}]"
-    },
-    {
       "source": "fii_dii_unverified",
-      "status": "SAVED",
-      "records": 2,
-      "actual_date": "2026-12-21",
-      "sha256": "1c0095c96ad91639d9962737bdd84507a4317e8a6032b94438d1df41eb2c498f",
-      "error": "",
-      "validation_status": [
-        "SCOPE_UNVERIFIED"
-      ],
-      "eligible_for_analysis": false,
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-23",
+      "error": "NSE cash API unavailable: https://www.nseindia.com/api/fiidiiTradeReact: Stale cash report: [datetime.date(2026, 12, 22), datetime.date(2026, 12, 22)]; expected=2026-12-23 | https://www.nseindia.in/api/fiidiiTradeReact: Stale cash report: [datetime.date(2026, 12, 22), datetime.date(2026, 12, 22)]; expected=2026-12-23",
       "scope_verified": false,
+      "eligible_for_analysis": false,
       "optional_source": true
     }
   ]
