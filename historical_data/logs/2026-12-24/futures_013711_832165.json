@@ -1,0 +1,94 @@
+{
+  "version": "1.5",
+  "collection_time": "2026-12-24T01:37:11.831563+05:30",
+  "successful_sources": [
+    "futures"
+  ],
+  "missing_sources": [
+    "fii_dii",
+    "participant_oi"
+  ],
+  "results": [
+    {
+      "source": "futures",
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-24",
+      "error": "404 Client Error: Not Found for url: https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261224_F_0000.csv.zip"
+    },
+    {
+      "source": "participant_oi",
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-24",
+      "error": "404 Client Error: Not Found for url: https://nsearchives.nseindia.com/content/nsccl/fao_participant_oi_24122026.csv"
+    },
+    {
+      "source": "futures",
+      "status": "SAVED",
+      "records": 651,
+      "actual_date": "2026-12-23",
+      "sha256": "0e78f8880dd31fc88fecbdcba2d0f89f7b56f1111e7c4197d2eb0aa0b9d5fa96",
+      "error": ""
+    },
+    {
+      "source": "participant_oi",
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-23",
+      "error": "Participant report date unverified"
+    },
+    {
+      "source": "futures",
+      "status": "UNCHANGED",
+      "records": 651,
+      "actual_date": "2026-12-22",
+      "sha256": "3623a1c9ec79a56649e4ca66fd937e54f7e346edfde3777edb5163055158ff96",
+      "error": ""
+    },
+    {
+      "source": "participant_oi",
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-22",
+      "error": "Participant report date unverified"
+    },
+    {
+      "source": "futures",
+      "status": "UNCHANGED",
+      "records": 651,
+      "actual_date": "2026-12-21",
+      "sha256": "13432140ec24b8d0e252276b9e41463860b69c49dbb5206d94b77075fd2bb700",
+      "error": ""
+    },
+    {
+      "source": "participant_oi",
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-21",
+      "error": "Participant report date unverified"
+    },
+    {
+      "source": "futures",
+      "status": "UNCHANGED",
+      "records": 651,
+      "actual_date": "2026-12-18",
+      "sha256": "e357efa170c0aa176a8aad91b1ccd320061bd41fc418387de4cd3039abc42739",
+      "error": ""
+    },
+    {
+      "source": "participant_oi",
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-18",
+      "error": "Participant report date unverified"
+    },
+    {
+      "source": "fii_dii",
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-24",
+      "error": "403 Client Error: Forbidden for url: https://www.nseindia.com/"
+    }
+  ]
+}
