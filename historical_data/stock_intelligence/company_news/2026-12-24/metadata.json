@@ -1,0 +1,15 @@
+{
+  "version": "1.6.0",
+  "source": "company_news",
+  "report_date": "2026-12-24",
+  "records": 234,
+  "sha256": "ec9d7c559f386811d76ec380aa6a9954b8e51bb040a7841c98d7e79231ab1c9c",
+  "checked_at": "2026-12-24T01:10:27.730599+05:30",
+  "requested_stocks": 218,
+  "returned_instrument_keys": 88,
+  "attempted_batches": 8,
+  "complete_batches": 8,
+  "rejected_records": 0,
+  "coverage_verified": false,
+  "errors": []
+}
