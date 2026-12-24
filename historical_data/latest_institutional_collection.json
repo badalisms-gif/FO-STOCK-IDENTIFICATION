@@ -1,18 +1,18 @@
 {
   "version": "1.5.4",
-  "collection_time": "2026-12-24T01:37:06.193824+05:30",
-  "latest_expected_date": "2026-12-24",
-  "overall_status": "PARTIAL",
+  "collection_time": "2026-12-25T01:41:02.568202+05:30",
+  "latest_expected_date": "2026-12-25",
+  "overall_status": "FAILED",
   "required_sources": [
     "participant_oi"
   ],
   "optional_sources": [
     "fii_dii_unverified"
   ],
-  "successful_sources": [
+  "successful_sources": [],
+  "missing_sources": [
     "participant_oi"
   ],
-  "missing_sources": [],
   "latest_missing_sources": [
     "participant_oi"
   ],
@@ -22,74 +22,50 @@
   "combined_cash_verified": false,
   "unverified_cash_available": false,
   "cash_eligible_for_analysis": false,
-  "historical_oi_failed_attempts": 1,
-  "failed_attempts": 2,
+  "historical_oi_failed_attempts": 5,
+  "failed_attempts": 6,
   "results": [
     {
       "source": "participant_oi",
       "status": "FAILED",
       "records": null,
+      "requested_date": "2026-12-25",
+      "error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/nsccl/fao_participant_oi_25122026.csv"
+    },
+    {
+      "source": "participant_oi",
+      "status": "FAILED",
+      "records": null,
       "requested_date": "2026-12-24",
-      "error": "404 Client Error: Not Found for url: https://nsearchives.nseindia.com/content/nsccl/fao_participant_oi_24122026.csv"
+      "error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/nsccl/fao_participant_oi_24122026.csv"
     },
     {
       "source": "participant_oi",
-      "status": "SAVED",
-      "records": 4,
-      "actual_date": "2026-12-23",
-      "sha256": "e31ef2f32cfe0afb97ad7c55711d04b7b6a656187d3906605becfc3cc7e1049f",
-      "error": "",
-      "validation_status": [
-        "VERIFIED_WITH_WARNING"
-      ],
-      "eligible_for_analysis": true,
-      "validation_warnings": "[{\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Call Long\", \"calculated\": 4752748, \"official\": 4752749, \"difference\": -1}, {\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Call Short\", \"calculated\": 4752748, \"official\": 4752749, \"difference\": -1}]"
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-23",
+      "error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/nsccl/fao_participant_oi_23122026.csv"
     },
     {
       "source": "participant_oi",
-      "status": "UNCHANGED",
-      "records": 4,
-      "actual_date": "2026-12-22",
-      "sha256": "b9b9c9c3e48b70740188cb53037c5be35154b428eb77dfe8223dacb00a598edc",
-      "error": "",
-      "validation_status": [
-        "VERIFIED_WITH_WARNING"
-      ],
-      "eligible_for_analysis": true,
-      "validation_warnings": "[{\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Put Long\", \"calculated\": 3494740, \"official\": 3494739, \"difference\": 1}, {\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Put Short\", \"calculated\": 3494740, \"official\": 3494739, \"difference\": 1}]"
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-22",
+      "error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/nsccl/fao_participant_oi_22122026.csv"
     },
     {
       "source": "participant_oi",
-      "status": "UNCHANGED",
-      "records": 4,
-      "actual_date": "2026-12-21",
-      "sha256": "5cd6b791150da89f2db790a4c2e03540064e34b2b84c11b8e48a075243113253",
-      "error": "",
-      "validation_status": [
-        "VERIFIED"
-      ],
-      "eligible_for_analysis": true,
-      "validation_warnings": "[]"
-    },
-    {
-      "source": "participant_oi",
-      "status": "UNCHANGED",
-      "records": 4,
-      "actual_date": "2026-12-18",
-      "sha256": "80921cfc8995a2bae0b09668cc05beb5812d161ae919b805e42d1d6d5a0c0be4",
-      "error": "",
-      "validation_status": [
-        "VERIFIED_WITH_WARNING"
-      ],
-      "eligible_for_analysis": true,
-      "validation_warnings": "[{\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Call Short\", \"calculated\": 5387928, \"official\": 5387929, \"difference\": -1}, {\"type\": \"MARKET_BALANCE\", \"segment\": \"Index Call\", \"official_long\": 5387929, \"official_short\": 5387929, \"difference\": 0, \"participant_difference\": 1}]"
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-21",
+      "error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/nsccl/fao_participant_oi_21122026.csv"
     },
     {
       "source": "fii_dii_unverified",
       "status": "FAILED",
       "records": null,
-      "requested_date": "2026-12-24",
-      "error": "NSE cash API unavailable: https://www.nseindia.com/api/fiidiiTradeReact: Stale cash report: [datetime.date(2026, 12, 23), datetime.date(2026, 12, 23)]; expected=2026-12-24 | https://www.nseindia.in/api/fiidiiTradeReact: Stale cash report: [datetime.date(2026, 12, 23), datetime.date(2026, 12, 23)]; expected=2026-12-24",
+      "requested_date": "2026-12-25",
+      "error": "NSE cash API unavailable: https://www.nseindia.com/api/fiidiiTradeReact: 403 Client Error: Forbidden for url: https://www.nseindia.com/api/fiidiiTradeReact | https://www.nseindia.in/api/fiidiiTradeReact: 403 Client Error: Forbidden for url: https://www.nseindia.in/api/fiidiiTradeReact",
       "scope_verified": false,
       "eligible_for_analysis": false,
       "optional_source": true
