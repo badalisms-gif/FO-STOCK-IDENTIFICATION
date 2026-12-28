@@ -29,8 +29,8 @@
   "Minimum Required Sessions": 5,
   "Coverage %": 100.0,
   "Turnover Type": "ESTIMATED FROM MINUTE OHLC",
-  "Started At": "2026-12-26T00:54:10.166644+05:30",
-  "Completed At": "2026-12-26T01:06:59.163299+05:30",
+  "Started At": "2026-12-29T04:57:47.366105+05:30",
+  "Completed At": "2026-12-29T05:04:59.215891+05:30",
   "Independent NSE Cross Check": false,
   "Status": "COMPLETE",
   "Errors": [],
@@ -1344,6 +1344,6 @@
       "Baseline Ready": true
     }
   ],
-  "Archive SHA256": "70f897be4a3855b5a08a273173177f4cf00ca5536639a62afae6544454210500",
+  "Archive SHA256": "54391fa1cb44cabb982ba61729e66da5f612b9686de59a01a5106e245fd27060",
   "Archive Path": "/home/runner/work/FO-STOCK-IDENTIFICATION/FO-STOCK-IDENTIFICATION/historical_data/stock_intelligence/intraday_baseline/2026-12-24/baseline.json.gz"
 }
