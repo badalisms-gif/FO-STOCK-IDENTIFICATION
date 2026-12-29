@@ -1,7 +1,7 @@
 {
   "version": "1.5.4",
-  "collection_time": "2026-12-29T05:25:40.254360+05:30",
-  "latest_expected_date": "2026-12-29",
+  "collection_time": "2026-12-30T02:57:44.076507+05:30",
+  "latest_expected_date": "2026-12-30",
   "overall_status": "PARTIAL",
   "required_sources": [
     "participant_oi"
@@ -29,12 +29,25 @@
       "source": "participant_oi",
       "status": "FAILED",
       "records": null,
-      "requested_date": "2026-12-29",
-      "error": "404 Client Error: Not Found for url: https://nsearchives.nseindia.com/content/nsccl/fao_participant_oi_29122026.csv"
+      "requested_date": "2026-12-30",
+      "error": "404 Client Error: Not Found for url: https://nsearchives.nseindia.com/content/nsccl/fao_participant_oi_30122026.csv"
     },
     {
       "source": "participant_oi",
       "status": "SAVED",
+      "records": 4,
+      "actual_date": "2026-12-29",
+      "sha256": "c52ebe89307a54b0a94cc4b7d618c4c039cbecbb9192a8595dda35381e716aa3",
+      "error": "",
+      "validation_status": [
+        "VERIFIED_WITH_WARNING"
+      ],
+      "eligible_for_analysis": true,
+      "validation_warnings": "[{\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Call Long\", \"calculated\": 3133131, \"official\": 3133130, \"difference\": 1}, {\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Put Long\", \"calculated\": 2786414, \"official\": 2786415, \"difference\": -1}, {\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Put Short\", \"calculated\": 2786414, \"official\": 2786415, \"difference\": -1}, {\"type\": \"MARKET_BALANCE\", \"segment\": \"Index Call\", \"official_long\": 3133130, \"official_short\": 3133130, \"difference\": 0, \"participant_difference\": 1}]"
+    },
+    {
+      "source": "participant_oi",
+      "status": "UNCHANGED",
       "records": 4,
       "actual_date": "2026-12-28",
       "sha256": "378700ade5031bcba122861b7dbbb728efcc17eb29b330ebabb608590960ddf6",
@@ -66,24 +79,11 @@
       "validation_warnings": "[]"
     },
     {
-      "source": "participant_oi",
-      "status": "UNCHANGED",
-      "records": 4,
-      "actual_date": "2026-12-23",
-      "sha256": "e31ef2f32cfe0afb97ad7c55711d04b7b6a656187d3906605becfc3cc7e1049f",
-      "error": "",
-      "validation_status": [
-        "VERIFIED_WITH_WARNING"
-      ],
-      "eligible_for_analysis": true,
-      "validation_warnings": "[{\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Call Long\", \"calculated\": 4752748, \"official\": 4752749, \"difference\": -1}, {\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Call Short\", \"calculated\": 4752748, \"official\": 4752749, \"difference\": -1}]"
-    },
-    {
       "source": "fii_dii_unverified",
       "status": "FAILED",
       "records": null,
-      "requested_date": "2026-12-29",
-      "error": "NSE cash API unavailable: https://www.nseindia.com/api/fiidiiTradeReact: Stale cash report: [datetime.date(2026, 12, 28), datetime.date(2026, 12, 28)]; expected=2026-12-29 | https://www.nseindia.in/api/fiidiiTradeReact: Stale cash report: [datetime.date(2026, 12, 28), datetime.date(2026, 12, 28)]; expected=2026-12-29",
+      "requested_date": "2026-12-30",
+      "error": "NSE cash API unavailable: https://www.nseindia.com/api/fiidiiTradeReact: Stale cash report: [datetime.date(2026, 12, 29), datetime.date(2026, 12, 29)]; expected=2026-12-30 | https://www.nseindia.in/api/fiidiiTradeReact: Stale cash report: [datetime.date(2026, 12, 29), datetime.date(2026, 12, 29)]; expected=2026-12-30",
       "scope_verified": false,
       "eligible_for_analysis": false,
       "optional_source": true
