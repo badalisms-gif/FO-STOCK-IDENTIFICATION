@@ -2,11 +2,11 @@
   "version": "1.6.0",
   "source": "cash_bhavcopy",
   "report_date": "2026-12-28",
-  "records": 218,
-  "sha256": "ec65f6ee4022b28c1e4f478e78f24e1fdf1ce5efbc191102461c0b8025fe4ea0",
-  "checked_at": "2026-12-29T16:51:41.577747+05:30",
-  "universe_size": 218,
-  "covered_stocks": 218,
-  "eligible_stocks": 218,
+  "records": 217,
+  "sha256": "0cfadec72a8221cdc0863227048410638e0fcdeafee9ee2d95d9d2a2decd80ce",
+  "checked_at": "2026-12-30T02:25:09.475373+05:30",
+  "universe_size": 217,
+  "covered_stocks": 217,
+  "eligible_stocks": 217,
   "coverage_verified": true
 }

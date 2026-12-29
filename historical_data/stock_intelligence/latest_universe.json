@@ -1,7 +1,7 @@
 {
   "version": "1.6.0",
-  "checked_at": "2026-12-29T16:51:41.415792+05:30",
-  "count": 218,
+  "checked_at": "2026-12-30T02:25:09.329301+05:30",
+  "count": 217,
   "stocks": {
     "360ONE": "NSE_EQ|INE466L01038",
     "ABB": "NSE_EQ|INE117A01022",
@@ -104,7 +104,6 @@
     "INDUSINDBK": "NSE_EQ|INE095A01012",
     "INDUSTOWER": "NSE_EQ|INE121J01017",
     "INFY": "NSE_EQ|INE009A01021",
-    "INOXWIND": "NSE_EQ|INE066P01011",
     "IOC": "NSE_EQ|INE242A01010",
     "IRFC": "NSE_EQ|INE053F01010",
     "ITC": "NSE_EQ|INE154A01025",
