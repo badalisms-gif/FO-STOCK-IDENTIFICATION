@@ -1,0 +1,31 @@
+{
+  "Version": "2.1.0",
+  "Cash Report Date": "2026-12-28",
+  "Snapshot Type": "RETRIEVAL TIME ONLY",
+  "Retrieved At": "2026-12-30T02:27:13.729004+05:30",
+  "Universe": 218,
+  "Requested Stocks": 218,
+  "Raw Contracts": 13654,
+  "Validated Contracts": 13654,
+  "Rejected Contracts": 0,
+  "Reconciled Stocks": 217,
+  "Validated Returned Chains": 217,
+  "Received Greeks %": 100.0,
+  "Usable Greeks %": 72.89,
+  "Liquidity Passed": 266,
+  "Research Ready Contracts": 256,
+  "Exchange Timestamp Verified": false,
+  "Independent NSE Cross Check": false,
+  "Option Direction Confirmed": false,
+  "Trade Signal": "NOT GENERATED",
+  "API Errors": [
+    {
+      "Symbol": "INOXWIND",
+      "Status": "UNAVAILABLE",
+      "Reason": "Option instrument unavailable"
+    }
+  ],
+  "Archive": "022713729004_9bfc6885105c.zip",
+  "SHA256": "9bfc6885105c7fec7e790ecb7a3dbc3c0ed610771721c67f2db8d17a8dec3f54",
+  "Storage": "LOCAL FILESYSTEM"
+}
