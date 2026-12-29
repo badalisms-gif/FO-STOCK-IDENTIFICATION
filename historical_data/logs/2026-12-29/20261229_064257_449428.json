@@ -1,0 +1,65 @@
+{
+  "version": "1.3",
+  "started": "2026-12-29T06:42:55.787766+05:30",
+  "finished": "2026-12-29T06:42:57.449413+05:30",
+  "collection_date": "2026-12-29",
+  "saved": 0,
+  "unchanged": 3,
+  "failed_attempts": 2,
+  "successful_sources": [
+    "bulk",
+    "short",
+    "universe"
+  ],
+  "missing_sources": [
+    "block"
+  ],
+  "results": [
+    {
+      "source": "universe",
+      "status": "UNCHANGED",
+      "records": 218,
+      "actual_date": "2026-12-29",
+      "sha256": "234c19b802dbc84cab1f7ef8d8e285ae9ebbf90c0487e2da8834f4e9eae8dca7",
+      "error": ""
+    },
+    {
+      "source": "bulk",
+      "status": "UNCHANGED",
+      "records": 178,
+      "fo_matched_current_universe": 2,
+      "requested_date": "2026-12-29",
+      "actual_date": "2026-12-28",
+      "date_match": false,
+      "sha256": "f8790d62a0399bb0bff28848c00f58d05bdba9cdc1eeb662dab77d1bbbf303ea",
+      "error": ""
+    },
+    {
+      "source": "block",
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-29",
+      "actual_date": null,
+      "error": "Invalid report date: NO RECORDS"
+    },
+    {
+      "source": "short",
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-29",
+      "actual_date": null,
+      "error": "HTTP 404"
+    },
+    {
+      "source": "short",
+      "status": "UNCHANGED",
+      "records": 63,
+      "fo_matched_current_universe": 38,
+      "requested_date": "2026-12-28",
+      "actual_date": "2026-12-24",
+      "date_match": false,
+      "sha256": "c475b4cc6c7b56db0a4cca9e0329c8a40e00347c8590c9330d2ad344a33c95e6",
+      "error": ""
+    }
+  ]
+}
