@@ -55,6 +55,7 @@ Report Date,Symbol,Traded Quantity,Delivery Quantity,Delivery %,Eligible For Ana
 2026-11-30,CROMPTON,5290646,3586637,67.79,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
 2026-11-30,CUB,6482811,4166604,64.27,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
 2026-11-30,CUMMINSIND,1329897,898928,67.59,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
+2026-11-30,CUPID,34032677,10344518,30.4,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
 2026-11-30,DABUR,6872952,4086341,59.46,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
 2026-11-30,DATAPATTNS,615846,202873,32.94,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
 2026-11-30,DELHIVERY,3757319,2154163,57.33,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
@@ -76,9 +77,11 @@ Report Date,Symbol,Traded Quantity,Delivery Quantity,Delivery %,Eligible For Ana
 2026-11-30,GODREJCP,2188606,1558053,71.19,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
 2026-11-30,GODREJPROP,1083304,722973,66.74,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
 2026-11-30,GRASIM,1608779,1317456,81.89,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
+2026-11-30,GROWW,107199396,73480086,68.55,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
 2026-11-30,GVT&D,1371852,912774,66.54,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
 2026-11-30,HAL,3083784,1525149,49.46,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
 2026-11-30,HAVELLS,3820003,2902097,75.97,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
+2026-11-30,HBLENGINE,1335588,769803,57.64,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
 2026-11-30,HCLTECH,6487255,4414044,68.04,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
 2026-11-30,HDFCAMC,1494601,996222,66.65,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
 2026-11-30,HDFCBANK,42364201,25748911,60.78,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
@@ -116,8 +119,10 @@ Report Date,Symbol,Traded Quantity,Delivery Quantity,Delivery %,Eligible For Ana
 2026-11-30,KOTAKBANK,26861287,18906192,70.38,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
 2026-11-30,KPITTECH,823619,271262,32.94,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
 2026-11-30,LAURUSLABS,2834471,1914096,67.53,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
+2026-11-30,LENSKART,40536587,26799228,66.11,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
 2026-11-30,LICHSGFIN,5238335,3368393,64.3,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
 2026-11-30,LICI,151154675,123202200,81.51,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
+2026-11-30,LLOYDSME,321492,179390,55.8,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
 2026-11-30,LODHA,3449070,1749791,50.73,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
 2026-11-30,LT,1928378,1216641,63.09,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
 2026-11-30,LTF,3362652,1938122,57.64,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
@@ -195,6 +200,7 @@ Report Date,Symbol,Traded Quantity,Delivery Quantity,Delivery %,Eligible For Ana
 2026-11-30,TATAPOWER,7385661,3900216,52.81,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
 2026-11-30,TATASTEEL,38270707,22287304,58.24,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
 2026-11-30,TCS,5330860,2134154,40.03,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
+2026-11-30,TDPOWERSYS,5569574,2674192,48.01,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
 2026-11-30,TECHM,5053512,3318693,65.67,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
 2026-11-30,TIINDIA,401581,230929,57.5,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
 2026-11-30,TITAN,1463205,958441,65.5,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
@@ -214,5 +220,6 @@ Report Date,Symbol,Traded Quantity,Delivery Quantity,Delivery %,Eligible For Ana
 2026-11-30,VOLTAS,1688679,1127406,66.76,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
 2026-11-30,WAAREEENER,914515,547996,59.92,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
 2026-11-30,WIPRO,23133833,14663931,63.39,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
+2026-11-30,WOCKPHARMA,862569,412659,47.84,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
 2026-11-30,YESBANK,116361545,73289070,62.98,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv
 2026-11-30,ZYDUSLIFE,2521029,1905380,75.58,True,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv

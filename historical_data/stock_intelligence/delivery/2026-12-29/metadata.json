@@ -2,11 +2,11 @@
   "version": "1.6.0",
   "source": "delivery",
   "report_date": "2026-12-29",
-  "records": 217,
-  "sha256": "c05ecaebc7d9b60a706ada6f28dbf1403a6399c2fe1f1ca294401429f3544d54",
-  "checked_at": "2026-12-30T02:25:09.472776+05:30",
-  "universe_size": 217,
-  "covered_stocks": 217,
-  "eligible_stocks": 217,
+  "records": 224,
+  "sha256": "24334a0895a1449fcba151441512cf096409902e217a538b34a216d91d73a514",
+  "checked_at": "2026-12-30T16:27:47.074963+05:30",
+  "universe_size": 224,
+  "covered_stocks": 224,
+  "eligible_stocks": 224,
   "coverage_verified": true
 }
