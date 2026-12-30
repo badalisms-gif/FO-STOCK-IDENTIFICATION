@@ -1,0 +1,79 @@
+{
+  "version": "1.3",
+  "started": "2026-12-30T15:15:47.893525+05:30",
+  "finished": "2026-12-30T15:15:50.536739+05:30",
+  "collection_date": "2026-12-30",
+  "saved": 2,
+  "unchanged": 3,
+  "failed_attempts": 1,
+  "successful_sources": [
+    "bulk",
+    "short",
+    "universe"
+  ],
+  "missing_sources": [
+    "block"
+  ],
+  "results": [
+    {
+      "source": "universe",
+      "status": "SAVED",
+      "records": 224,
+      "actual_date": "2026-12-30",
+      "sha256": "85a14180aa3e4c1120950e66bc059dc6fbddd480eb730dd354dba918125bb7a2",
+      "error": ""
+    },
+    {
+      "source": "bulk",
+      "status": "UNCHANGED",
+      "records": 205,
+      "fo_matched_current_universe": 0,
+      "requested_date": "2026-12-30",
+      "actual_date": "2026-12-29",
+      "date_match": false,
+      "sha256": "b2bd08f31f7b4240a9d5710911a8eae07dc3409086ea3845ac9f2abad88d7b98",
+      "error": ""
+    },
+    {
+      "source": "block",
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2026-12-30",
+      "actual_date": null,
+      "error": "Invalid report date: NO RECORDS"
+    },
+    {
+      "source": "short",
+      "status": "SAVED",
+      "records": 189,
+      "fo_matched_current_universe": 173,
+      "requested_date": "2026-12-30",
+      "actual_date": "2026-12-29",
+      "date_match": false,
+      "sha256": "3412324eae648ab90d80296c3aff12b045d01f5aaebfcb30e970305a692396f7",
+      "error": ""
+    },
+    {
+      "source": "short",
+      "status": "UNCHANGED",
+      "records": 64,
+      "fo_matched_current_universe": 42,
+      "requested_date": "2026-12-29",
+      "actual_date": "2026-12-28",
+      "date_match": false,
+      "sha256": "e0596aa15efa53565e0d46eec52c82e46d5f55d7eab06f5103fb67ea9a882dd0",
+      "error": ""
+    },
+    {
+      "source": "short",
+      "status": "UNCHANGED",
+      "records": 63,
+      "fo_matched_current_universe": 38,
+      "requested_date": "2026-12-28",
+      "actual_date": "2026-12-24",
+      "date_match": false,
+      "sha256": "c475b4cc6c7b56db0a4cca9e0329c8a40e00347c8590c9330d2ad344a33c95e6",
+      "error": ""
+    }
+  ]
+}
