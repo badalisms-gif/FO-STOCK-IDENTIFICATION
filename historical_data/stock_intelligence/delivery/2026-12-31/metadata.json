@@ -1,0 +1,12 @@
+{
+  "version": "1.6.0",
+  "source": "delivery",
+  "report_date": "2026-12-31",
+  "records": 224,
+  "sha256": "35b90d3bc18d726cf5b2c05205c6f2c891362c9d402d7fff08932a3cc7fbb6aa",
+  "checked_at": "2027-01-01T02:08:43.936548+05:30",
+  "universe_size": 224,
+  "covered_stocks": 224,
+  "eligible_stocks": 224,
+  "coverage_verified": true
+}
