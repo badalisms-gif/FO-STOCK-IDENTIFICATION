@@ -1,6 +1,6 @@
 {
   "version": "1.5",
-  "collection_time": "2026-12-31T02:22:03.405889+05:30",
+  "collection_time": "2027-01-01T02:30:08.947596+05:30",
   "successful_sources": [
     "futures"
   ],
@@ -13,19 +13,34 @@
       "source": "futures",
       "status": "FAILED",
       "records": null,
-      "requested_date": "2026-12-31",
-      "error": "404 Client Error: Not Found for url: https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261231_F_0000.csv.zip"
+      "requested_date": "2027-01-01",
+      "error": "404 Client Error: Not Found for url: https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20270101_F_0000.csv.zip"
+    },
+    {
+      "source": "participant_oi",
+      "status": "FAILED",
+      "records": null,
+      "requested_date": "2027-01-01",
+      "error": "404 Client Error: Not Found for url: https://nsearchives.nseindia.com/content/nsccl/fao_participant_oi_01012027.csv"
+    },
+    {
+      "source": "futures",
+      "status": "SAVED",
+      "records": 669,
+      "actual_date": "2026-12-31",
+      "sha256": "b3e3de70eb8b120af3272b4d3f4221a6408914b8e2e3a5d3024825b1ea30c51f",
+      "error": ""
     },
     {
       "source": "participant_oi",
       "status": "FAILED",
       "records": null,
       "requested_date": "2026-12-31",
-      "error": "404 Client Error: Not Found for url: https://nsearchives.nseindia.com/content/nsccl/fao_participant_oi_31122026.csv"
+      "error": "Participant report date unverified"
     },
     {
       "source": "futures",
-      "status": "SAVED",
+      "status": "UNCHANGED",
       "records": 669,
       "actual_date": "2026-12-30",
       "sha256": "9f8c2e1c0fa599104c6e5d4ae78f5359ea9a68d7d5bb61f1be3ec415ce827be8",
@@ -69,24 +84,10 @@
       "error": "Participant report date unverified"
     },
     {
-      "source": "futures",
-      "status": "FAILED",
-      "records": null,
-      "requested_date": "2026-12-25",
-      "error": "404 Client Error: Not Found for url: https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261225_F_0000.csv.zip"
-    },
-    {
-      "source": "participant_oi",
-      "status": "FAILED",
-      "records": null,
-      "requested_date": "2026-12-25",
-      "error": "404 Client Error: Not Found for url: https://nsearchives.nseindia.com/content/nsccl/fao_participant_oi_25122026.csv"
-    },
-    {
       "source": "fii_dii",
       "status": "FAILED",
       "records": null,
-      "requested_date": "2026-12-31",
+      "requested_date": "2027-01-01",
       "error": "403 Client Error: Forbidden for url: https://www.nseindia.com/"
     }
   ]
