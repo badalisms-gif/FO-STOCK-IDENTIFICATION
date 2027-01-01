@@ -1,10 +1,10 @@
 {
   "version": "1.3",
-  "started": "2027-01-01T15:36:09.249196+05:30",
-  "finished": "2027-01-01T15:36:11.533564+05:30",
-  "collection_date": "2027-01-01",
-  "saved": 1,
-  "unchanged": 6,
+  "started": "2027-01-02T02:54:57.847965+05:30",
+  "finished": "2027-01-02T02:54:59.554721+05:30",
+  "collection_date": "2027-01-02",
+  "saved": 3,
+  "unchanged": 3,
   "failed_attempts": 0,
   "successful_sources": [
     "block",
@@ -16,37 +16,37 @@
   "results": [
     {
       "source": "universe",
-      "status": "UNCHANGED",
+      "status": "SAVED",
       "records": 224,
-      "actual_date": "2027-01-01",
+      "actual_date": "2027-01-02",
       "sha256": "85a14180aa3e4c1120950e66bc059dc6fbddd480eb730dd354dba918125bb7a2",
       "error": ""
     },
     {
       "source": "bulk",
-      "status": "UNCHANGED",
-      "records": 161,
-      "fo_matched_current_universe": 0,
-      "requested_date": "2027-01-01",
-      "actual_date": "2026-12-31",
+      "status": "SAVED",
+      "records": 168,
+      "fo_matched_current_universe": 8,
+      "requested_date": "2027-01-02",
+      "actual_date": "2027-01-01",
       "date_match": false,
-      "sha256": "35a01c1a2a23e9b98c84ea01fe993c9a6aa5283a7f5b683a8cdebab32238eae9",
+      "sha256": "78dceb55ed05b649a8d0156ebc92d22c6328183ab7a6f4868c703b19617907d2",
       "error": ""
     },
     {
       "source": "block",
-      "status": "UNCHANGED",
-      "records": 5,
-      "fo_matched_current_universe": 2,
-      "requested_date": "2027-01-01",
-      "actual_date": "2026-12-31",
+      "status": "SAVED",
+      "records": 17,
+      "fo_matched_current_universe": 0,
+      "requested_date": "2027-01-02",
+      "actual_date": "2027-01-01",
       "date_match": false,
-      "sha256": "83db733cbeab335bb6157a8c6553796df5e992d648e752401dd04fd6e97f5140",
+      "sha256": "b3b47455428395931d21b2a01ddbacefb8ecb5db357c5140065572af591455cd",
       "error": ""
     },
     {
       "source": "short",
-      "status": "SAVED",
+      "status": "UNCHANGED",
       "records": 71,
       "fo_matched_current_universe": 50,
       "requested_date": "2027-01-01",
@@ -75,17 +75,6 @@
       "actual_date": "2026-12-29",
       "date_match": false,
       "sha256": "3412324eae648ab90d80296c3aff12b045d01f5aaebfcb30e970305a692396f7",
-      "error": ""
-    },
-    {
-      "source": "short",
-      "status": "UNCHANGED",
-      "records": 64,
-      "fo_matched_current_universe": 42,
-      "requested_date": "2026-12-29",
-      "actual_date": "2026-12-28",
-      "date_match": false,
-      "sha256": "e0596aa15efa53565e0d46eec52c82e46d5f55d7eab06f5103fb67ea9a882dd0",
       "error": ""
     }
   ]
