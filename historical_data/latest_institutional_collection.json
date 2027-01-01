@@ -1,8 +1,8 @@
 {
   "version": "1.5.4",
-  "collection_time": "2027-01-01T02:29:57.491679+05:30",
+  "collection_time": "2027-01-02T02:55:57.671560+05:30",
   "latest_expected_date": "2027-01-01",
-  "overall_status": "PARTIAL",
+  "overall_status": "COMPLETE",
   "required_sources": [
     "participant_oi"
   ],
@@ -10,31 +10,36 @@
     "fii_dii_unverified"
   ],
   "successful_sources": [
+    "fii_dii_unverified",
     "participant_oi"
   ],
   "missing_sources": [],
-  "latest_missing_sources": [
-    "participant_oi"
-  ],
-  "participant_oi_latest_available": false,
-  "participant_oi_latest_eligible": false,
+  "latest_missing_sources": [],
+  "participant_oi_latest_available": true,
+  "participant_oi_latest_eligible": true,
   "combined_cash_required": false,
   "combined_cash_verified": false,
-  "unverified_cash_available": false,
+  "unverified_cash_available": true,
   "cash_eligible_for_analysis": false,
-  "historical_oi_failed_attempts": 1,
-  "failed_attempts": 2,
+  "historical_oi_failed_attempts": 0,
+  "failed_attempts": 0,
   "results": [
     {
       "source": "participant_oi",
-      "status": "FAILED",
-      "records": null,
-      "requested_date": "2027-01-01",
-      "error": "404 Client Error: Not Found for url: https://nsearchives.nseindia.com/content/nsccl/fao_participant_oi_01012027.csv"
+      "status": "SAVED",
+      "records": 4,
+      "actual_date": "2027-01-01",
+      "sha256": "82e9c90dde5bdeff42a50771259dfc259f09beb5b3a3171de9dc446732b28cb0",
+      "error": "",
+      "validation_status": [
+        "VERIFIED_WITH_WARNING"
+      ],
+      "eligible_for_analysis": true,
+      "validation_warnings": "[{\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Call Long\", \"calculated\": 5250766, \"official\": 5250765, \"difference\": 1}, {\"type\": \"COLUMN_TOTAL\", \"field\": \"Index Put Short\", \"calculated\": 4652191, \"official\": 4652192, \"difference\": -1}, {\"type\": \"MARKET_BALANCE\", \"segment\": \"Index Call\", \"official_long\": 5250765, \"official_short\": 5250765, \"difference\": 0, \"participant_difference\": 1}, {\"type\": \"MARKET_BALANCE\", \"segment\": \"Index Put\", \"official_long\": 4652192, \"official_short\": 4652192, \"difference\": 0, \"participant_difference\": 1}]"
     },
     {
       "source": "participant_oi",
-      "status": "SAVED",
+      "status": "UNCHANGED",
       "records": 4,
       "actual_date": "2026-12-31",
       "sha256": "ead908562fa4c5dc4f5c9c63f1909329422999b3540250a1ecedb628f05fb5a5",
@@ -86,12 +91,16 @@
     },
     {
       "source": "fii_dii_unverified",
-      "status": "FAILED",
-      "records": null,
-      "requested_date": "2027-01-01",
-      "error": "NSE cash API unavailable: https://www.nseindia.com/api/fiidiiTradeReact: Stale cash report: [datetime.date(2026, 12, 31), datetime.date(2026, 12, 31)]; expected=2027-01-01 | https://www.nseindia.in/api/fiidiiTradeReact: Stale cash report: [datetime.date(2026, 12, 31), datetime.date(2026, 12, 31)]; expected=2027-01-01",
-      "scope_verified": false,
+      "status": "SAVED",
+      "records": 2,
+      "actual_date": "2027-01-01",
+      "sha256": "acce323922c85b20b96731b8cc5658c82fb30cf33e452f03a4d1b4fde05d18a4",
+      "error": "",
+      "validation_status": [
+        "SCOPE_UNVERIFIED"
+      ],
       "eligible_for_analysis": false,
+      "scope_verified": false,
       "optional_source": true
     }
   ]

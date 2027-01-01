@@ -1,0 +1,10 @@
+{
+  "source": "participant_oi",
+  "report_date": "2027-01-01",
+  "origin": "https://nsearchives.nseindia.com/content/nsccl/fao_participant_oi_01012027.csv",
+  "engine_version": "1.5",
+  "version": "1.3",
+  "sha256": "82e9c90dde5bdeff42a50771259dfc259f09beb5b3a3171de9dc446732b28cb0",
+  "records": 4,
+  "saved_at": "2027-01-02T02:55:56.009187+05:30"
+}
