@@ -1,11 +1,11 @@
 {
   "version": "1.3",
-  "started": "2027-01-01T04:17:26.396795+05:30",
-  "finished": "2027-01-01T04:17:29.675503+05:30",
+  "started": "2027-01-01T15:36:09.249196+05:30",
+  "finished": "2027-01-01T15:36:11.533564+05:30",
   "collection_date": "2027-01-01",
-  "saved": 0,
+  "saved": 1,
   "unchanged": 6,
-  "failed_attempts": 1,
+  "failed_attempts": 0,
   "successful_sources": [
     "block",
     "bulk",
@@ -46,11 +46,14 @@
     },
     {
       "source": "short",
-      "status": "FAILED",
-      "records": null,
+      "status": "SAVED",
+      "records": 71,
+      "fo_matched_current_universe": 50,
       "requested_date": "2027-01-01",
-      "actual_date": null,
-      "error": "HTTP 404"
+      "actual_date": "2026-12-31",
+      "date_match": false,
+      "sha256": "71a09ad3dd17352049eaee03bc5faabbbd7864be3f2420f0f922b5be2dff86a2",
+      "error": ""
     },
     {
       "source": "short",
