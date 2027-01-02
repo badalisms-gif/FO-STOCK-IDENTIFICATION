@@ -1,0 +1,81 @@
+{
+  "version": "1.3",
+  "started": "2027-01-02T15:00:42.160850+05:30",
+  "finished": "2027-01-02T15:00:44.883044+05:30",
+  "collection_date": "2027-01-02",
+  "saved": 0,
+  "unchanged": 6,
+  "failed_attempts": 0,
+  "successful_sources": [
+    "block",
+    "bulk",
+    "short",
+    "universe"
+  ],
+  "missing_sources": [],
+  "results": [
+    {
+      "source": "universe",
+      "status": "UNCHANGED",
+      "records": 224,
+      "actual_date": "2027-01-02",
+      "sha256": "85a14180aa3e4c1120950e66bc059dc6fbddd480eb730dd354dba918125bb7a2",
+      "error": ""
+    },
+    {
+      "source": "bulk",
+      "status": "UNCHANGED",
+      "records": 168,
+      "fo_matched_current_universe": 8,
+      "requested_date": "2027-01-02",
+      "actual_date": "2027-01-01",
+      "date_match": false,
+      "sha256": "78dceb55ed05b649a8d0156ebc92d22c6328183ab7a6f4868c703b19617907d2",
+      "error": ""
+    },
+    {
+      "source": "block",
+      "status": "UNCHANGED",
+      "records": 17,
+      "fo_matched_current_universe": 0,
+      "requested_date": "2027-01-02",
+      "actual_date": "2027-01-01",
+      "date_match": false,
+      "sha256": "b3b47455428395931d21b2a01ddbacefb8ecb5db357c5140065572af591455cd",
+      "error": ""
+    },
+    {
+      "source": "short",
+      "status": "UNCHANGED",
+      "records": 71,
+      "fo_matched_current_universe": 50,
+      "requested_date": "2027-01-01",
+      "actual_date": "2026-12-31",
+      "date_match": false,
+      "sha256": "71a09ad3dd17352049eaee03bc5faabbbd7864be3f2420f0f922b5be2dff86a2",
+      "error": ""
+    },
+    {
+      "source": "short",
+      "status": "UNCHANGED",
+      "records": 140,
+      "fo_matched_current_universe": 106,
+      "requested_date": "2026-12-31",
+      "actual_date": "2026-12-30",
+      "date_match": false,
+      "sha256": "88eab302f184e33fc21496d9d2814df262005d2eb57079a9c7680e6bce4c76f2",
+      "error": ""
+    },
+    {
+      "source": "short",
+      "status": "UNCHANGED",
+      "records": 189,
+      "fo_matched_current_universe": 173,
+      "requested_date": "2026-12-30",
+      "actual_date": "2026-12-29",
+      "date_match": false,
+      "sha256": "3412324eae648ab90d80296c3aff12b045d01f5aaebfcb30e970305a692396f7",
+      "error": ""
+    }
+  ]
+}
